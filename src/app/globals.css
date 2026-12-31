@@ -198,7 +198,7 @@ html[lang="ar"] .font-sans {
 html[lang="fa"] body,
 html[lang="fa"] .font-serif,
 html[lang="fa"] .font-sans {
-  font-family: var(--font-farsi), var(--font-amiri), sans-serif !important;
+  font-family: "Vazirmatn", sans-serif !important;
   line-height: 1.85;
 }
 

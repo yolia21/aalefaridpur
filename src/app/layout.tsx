@@ -4,7 +4,6 @@ import {
   Amiri,
   Plus_Jakarta_Sans,
   Noto_Nastaliq_Urdu,
-  Vazirmatn,
   Noto_Sans_Devanagari
 } from "next/font/google";
 import "./globals.css";
@@ -34,13 +33,6 @@ const notoNastaliqUrdu = Noto_Nastaliq_Urdu({
   subsets: ["arabic"],
   variable: "--font-urdu",
   weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
-
-const vazirmatn = Vazirmatn({
-  subsets: ["arabic", "latin"],
-  variable: "--font-farsi",
-  weight: ["300", "400", "500", "600", "700"],
   display: "swap",
 });
 
@@ -88,8 +80,14 @@ export default function RootLayout({
       lang="en"
       dir="ltr"
       suppressHydrationWarning
-      className={`${playfair.variable} ${amiri.variable} ${plusJakarta.variable} ${notoNastaliqUrdu.variable} ${vazirmatn.variable} ${notoSansDevanagari.variable} h-full scroll-smooth antialiased`}
+      className={`${playfair.variable} ${amiri.variable} ${plusJakarta.variable} ${notoNastaliqUrdu.variable} ${notoSansDevanagari.variable} h-full scroll-smooth antialiased`}
     >
+      <head>
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap"
+        />
+      </head>
       <body className="min-h-full flex flex-col bg-cream-light text-stone-900 selection:bg-gold-base/30 selection:text-lapis-deep">
         {children}
       </body>
