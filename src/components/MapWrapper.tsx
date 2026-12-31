@@ -155,7 +155,10 @@ const MapWrapper: React.FC<MapWrapperProps> = ({
   const polylinePositions = waypoints.map((w) => w.coords);
 
   return (
-    <div className="historical-map w-full h-full relative rounded-md overflow-hidden bg-cream-base/10 shadow-lg border border-gold-base/20">
+    <div
+      dir="ltr"
+      className="notranslate historical-map w-full h-full relative rounded-md overflow-hidden bg-cream-base/10 shadow-lg border border-gold-base/20"
+    >
       <MapContainer
         center={mapCenter}
         zoom={mapZoom}

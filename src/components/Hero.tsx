@@ -21,7 +21,7 @@ export const Hero: React.FC = () => {
         <div className="mb-6 inline-flex items-center justify-center p-2 border border-gold-base/30 rounded-full bg-lapis-deep/80 shadow-lg">
           <div className="w-16 h-16 rounded-full border border-gold-base/50 flex items-center justify-center bg-lapis-base">
             {/* Arabic Script for 'Syed' inside medallion */}
-            <span className="font-amiri text-2xl text-gold-light leading-none pt-1 select-none">سید</span>
+            <span className="notranslate font-amiri text-2xl text-gold-light leading-none pt-1 select-none">سید</span>
           </div>
         </div>
 
@@ -45,7 +45,7 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Dual-Language Calligraphy Header */}
-        <div className="mb-8 font-amiri text-2xl sm:text-3xl md:text-4xl text-gold-light tracking-wide flex flex-row-reverse gap-4 select-none animate-pulse">
+        <div className="notranslate mb-8 font-amiri text-2xl sm:text-3xl md:text-4xl text-gold-light tracking-wide flex flex-row-reverse gap-4 select-none animate-pulse" dir="rtl">
           <span>آلِ بیت</span>
           <span className="text-gold-base/50 text-xl">|</span>
           <span>ہجرتِ مدینہ</span>
@@ -65,7 +65,7 @@ export const Hero: React.FC = () => {
           <span className="absolute -top-4 left-6 text-gold-base/20 text-7xl font-serif select-none leading-none">“</span>
           
           <blockquote className="text-stone-200 font-serif text-base sm:text-lg md:text-xl leading-relaxed italic relative z-10 px-4 sm:px-6">
-            &ldquo;This record preserves the noble heritage, spiritual legacy, and historical migrations of the Syed family of Faridpur. Tracing their roots to the Ahl al-Bayt (<span className="font-amiri not-italic text-gold-light text-xl sm:text-2xl font-bold">آلِ بیت</span>), the descendants of this lineage have served as jurists, saints, and defenders of justice across centuries.&rdquo;
+            &ldquo;This record preserves the noble heritage, spiritual legacy, and historical migrations of the Syed family of Faridpur. Tracing their roots to the Ahl al-Bayt (<span className="notranslate font-amiri not-italic text-gold-light text-xl sm:text-2xl font-bold" dir="rtl">آلِ بیت</span>), the descendants of this lineage have served as jurists, saints, and defenders of justice across centuries.&rdquo;
           </blockquote>
 
           {/* Closing Quote SVG Mark */}

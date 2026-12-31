@@ -228,10 +228,10 @@ export const LineageTree: React.FC = () => {
     };
 
     return (
-      <div key={node.id} className="relative pl-5 sm:pl-6">
+      <div key={node.id} className="relative ps-5 sm:ps-6">
         {/* Branch connector lines */}
-        <div className="absolute left-0 top-0 bottom-0 w-px bg-gold-base/30" />
-        <div className="absolute left-0 top-6 w-5 sm:w-6 h-px bg-gold-base/40" />
+        <div className="absolute start-0 top-0 bottom-0 w-px bg-gold-base/30" />
+        <div className="absolute start-0 top-6 w-5 sm:w-6 h-px bg-gold-base/40" />
 
         <div
           id={`shajara-node-${node.id}`}
@@ -245,7 +245,7 @@ export const LineageTree: React.FC = () => {
             <button
               type="button"
               onClick={() => handleSelectBio(bio)}
-              className="flex-1 text-left focus:outline-none group"
+              className="flex-1 text-start focus:outline-none group"
             >
               <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                 <span
@@ -283,7 +283,7 @@ export const LineageTree: React.FC = () => {
 
               {node.urduName && (
                 <span
-                  className={`font-amiri text-sm block mt-1 ${
+                  className={`notranslate font-amiri text-sm block mt-1 ${
                     isSelected || isHighlighted
                       ? "text-gold-base"
                       : "text-gold-dark"
@@ -379,7 +379,7 @@ export const LineageTree: React.FC = () => {
             The Continuous Lineage Tree
           </h2>
           <span
-            className="font-amiri text-xl sm:text-2xl text-gold-base block mt-2 tracking-wide"
+            className="notranslate font-amiri text-xl sm:text-2xl text-gold-base block mt-2 tracking-wide"
             dir="rtl"
           >
             خاندانی شجرہ نسب
@@ -400,7 +400,7 @@ export const LineageTree: React.FC = () => {
         {/* Ancestor Search Bar */}
         <div className="relative max-w-xl mx-auto mb-14 z-30">
           <div className="relative flex items-center">
-            <Search className="w-4 h-4 text-gold-dark absolute left-4 pointer-events-none" />
+            <Search className="w-4 h-4 text-gold-dark absolute start-4 pointer-events-none" />
             <input
               type="text"
               value={searchQuery}
@@ -411,7 +411,7 @@ export const LineageTree: React.FC = () => {
               onFocus={() => setIsSearchOpen(true)}
               placeholder="Search ancestor by English or Urdu name (e.g., Dawood, Shubrati, مکی)..."
               aria-label="Search ancestor in Shajara"
-              className="w-full pl-11 pr-10 py-3.5 rounded-lg bg-cream-light border-2 border-gold-base/40 focus:border-gold-base focus:outline-none text-sm text-stone-900 placeholder:text-stone-400 shadow-sm font-sans transition-colors"
+              className="w-full ps-11 pe-10 py-3.5 rounded-lg bg-cream-light border-2 border-gold-base/40 focus:border-gold-base focus:outline-none text-sm text-stone-900 placeholder:text-stone-400 shadow-sm font-sans transition-colors"
             />
             {searchQuery && (
               <button
@@ -421,7 +421,7 @@ export const LineageTree: React.FC = () => {
                   setIsSearchOpen(false);
                 }}
                 aria-label="Clear search"
-                className="absolute right-3 p-1 text-stone-400 hover:text-lapis-base transition-colors"
+                className="absolute end-3 p-1 text-stone-400 hover:text-lapis-base transition-colors"
               >
                 <X className="w-4 h-4" />
               </button>
@@ -430,7 +430,7 @@ export const LineageTree: React.FC = () => {
 
           {/* Search Dropdown Results */}
           {isSearchOpen && searchQuery.trim().length > 0 && (
-            <div className="absolute left-0 right-0 mt-2 bg-cream-light border border-gold-base/50 rounded-lg shadow-xl overflow-hidden max-h-80 overflow-y-auto">
+            <div className="absolute inset-x-0 mt-2 bg-cream-light border border-gold-base/50 rounded-lg shadow-xl overflow-hidden max-h-80 overflow-y-auto">
               {searchResults.length > 0 ? (
                 <ul className="divide-y divide-cream-dark/60">
                   {searchResults.map((entry) => (
@@ -438,7 +438,7 @@ export const LineageTree: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => handleJumpToAncestor(entry)}
-                        className="w-full px-4 py-3 text-left hover:bg-cream-base transition-colors flex items-center justify-between gap-3"
+                        className="w-full px-4 py-3 text-start hover:bg-cream-base transition-colors flex items-center justify-between gap-3"
                       >
                         <div className="min-w-0">
                           <div className="font-serif text-sm font-bold text-lapis-base truncate">
@@ -451,7 +451,7 @@ export const LineageTree: React.FC = () => {
                         </div>
                         {entry.urduName && (
                           <span
-                            className="font-amiri text-sm text-gold-dark shrink-0"
+                            className="notranslate font-amiri text-sm text-gold-dark shrink-0"
                             dir="rtl"
                           >
                             {entry.urduName}
@@ -503,7 +503,7 @@ export const LineageTree: React.FC = () => {
                         {node.eraStart.label}
                       </span>
                       <span
-                        className="font-amiri text-xs text-gold-base block mt-0.5"
+                        className="notranslate font-amiri text-xs text-gold-base block mt-0.5"
                         dir="rtl"
                       >
                         {node.eraStart.urduLabel}
@@ -513,12 +513,12 @@ export const LineageTree: React.FC = () => {
                   </div>
                 )}
 
-                {/* Main Row: Left Era Label Column (Desktop) + Continuous Vertical Spine & Node */}
+                {/* Main Row: Side Era Label Column (Desktop) + Continuous Vertical Spine & Node */}
                 <div className="flex flex-col lg:flex-row lg:items-start">
-                  {/* Left Side Era Label Column (Desktop) */}
-                  <div className="hidden lg:flex lg:w-64 lg:shrink-0 lg:pr-8 lg:justify-end lg:pt-2">
+                  {/* Side Era Label Column (Desktop — mirrors cleanly in RTL) */}
+                  <div className="hidden lg:flex lg:w-64 lg:shrink-0 lg:pe-8 lg:justify-end lg:pt-2">
                     {node.eraStart && (
-                      <div className="relative text-right border-r-2 border-gold-base/60 pr-4 py-1 max-w-[230px]">
+                      <div className="relative text-end border-e-2 border-gold-base/60 pe-4 py-1 max-w-[230px]">
                         <span className="text-[10px] font-sans font-semibold uppercase tracking-widest text-gold-dark block">
                           {node.eraStart.period}
                         </span>
@@ -526,7 +526,7 @@ export const LineageTree: React.FC = () => {
                           {node.eraStart.label}
                         </h3>
                         <span
-                          className="font-amiri text-sm text-gold-base block mt-1"
+                          className="notranslate font-amiri text-sm text-gold-base block mt-1"
                           dir="rtl"
                         >
                           {node.eraStart.urduLabel}
@@ -535,19 +535,19 @@ export const LineageTree: React.FC = () => {
                     )}
                   </div>
 
-                  {/* Right/Center Spine & Node Column */}
-                  <div className="relative flex-1 pl-8 sm:pl-10 pb-6">
+                  {/* Spine & Node Column */}
+                  <div className="relative flex-1 ps-8 sm:ps-10 pb-6">
                     {/* Continuous Vertical Gold Spine */}
                     {!isLast && (
-                      <div className="absolute left-3 sm:left-4 top-6 bottom-0 w-0.5 bg-gradient-to-b from-gold-base via-gold-base/70 to-gold-base/60 pointer-events-none" />
+                      <div className="absolute start-3 sm:start-4 top-6 bottom-0 w-0.5 bg-gradient-to-b from-gold-base via-gold-base/70 to-gold-base/60 pointer-events-none" />
                     )}
                     {idx > 0 && (
-                      <div className="absolute left-3 sm:left-4 top-0 h-6 w-0.5 bg-gold-base/70 pointer-events-none" />
+                      <div className="absolute start-3 sm:start-4 top-0 h-6 w-0.5 bg-gold-base/70 pointer-events-none" />
                     )}
 
                     {/* Spine Medallion Bullet */}
                     <div
-                      className={`absolute left-[5px] sm:left-[9px] top-4 w-4 h-4 rounded-full border-2 flex items-center justify-center z-10 transition-all duration-300 ${
+                      className={`absolute start-[5px] sm:start-[9px] top-4 w-4 h-4 rounded-full border-2 flex items-center justify-center z-10 transition-all duration-300 ${
                         isSelected || isHighlighted
                           ? "bg-gold-base border-lapis-deep scale-125 shadow"
                           : node.eraStart
@@ -619,7 +619,7 @@ export const LineageTree: React.FC = () => {
 
                         {node.urduName && (
                           <span
-                            className={`font-amiri text-sm sm:text-base font-semibold shrink-0 ${
+                            className={`notranslate font-amiri text-sm sm:text-base font-semibold shrink-0 ${
                               isSelected || isHighlighted
                                 ? "text-gold-base"
                                 : "text-gold-dark"
@@ -717,7 +717,7 @@ export const LineageTree: React.FC = () => {
           aria-labelledby="bio-drawer-title"
         >
           <div
-            className="relative w-full max-w-md bg-lapis-deep text-cream-light h-full overflow-y-auto border-l-2 border-gold-base/50 shadow-2xl p-6 sm:p-8 flex flex-col justify-between"
+            className="relative w-full max-w-md bg-lapis-deep text-cream-light h-full overflow-y-auto border-s-2 border-gold-base/50 shadow-2xl p-6 sm:p-8 flex flex-col justify-between"
             onClick={(e) => e.stopPropagation()}
           >
             <div>
@@ -735,7 +735,7 @@ export const LineageTree: React.FC = () => {
                   </h3>
                   {selectedBio.urduName && (
                     <span
-                      className="font-amiri text-xl text-gold-base block mt-2"
+                      className="notranslate font-amiri text-xl text-gold-base block mt-2"
                       dir="rtl"
                     >
                       {selectedBio.urduName}

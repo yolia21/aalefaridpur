@@ -39,7 +39,7 @@ export const MigrationMap: React.FC = () => {
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-gold-light font-bold tracking-tight">
             Interactive Migration Timeline
           </h2>
-          <span className="font-amiri text-xl sm:text-2xl text-gold-base block mt-2 tracking-wide" dir="rtl">
+          <span className="notranslate font-amiri text-xl sm:text-2xl text-gold-base block mt-2 tracking-wide" dir="rtl">
             تاریخی ہجرت کا نقشہ
           </span>
           <div className="mt-4 flex items-center justify-center">
@@ -60,7 +60,7 @@ export const MigrationMap: React.FC = () => {
               Timeline Nodes
             </h3>
             
-            <div className="relative pl-6 border-l-2 border-gold-base/20 ml-3 py-2 space-y-6">
+            <div className="relative ps-6 border-s-2 border-gold-base/20 ms-3 py-2 space-y-6">
               {migrationSteps.map((step) => {
                 const isActive = activeStep === step.step;
                 return (
@@ -73,7 +73,7 @@ export const MigrationMap: React.FC = () => {
                   >
                     {/* Node Bullet */}
                     <div
-                      className={`absolute -left-[33px] top-1 w-6 h-6 rounded-full border-2 flex items-center justify-center transition-all duration-300 ${
+                      className={`absolute -start-[33px] top-1 w-6 h-6 rounded-full border-2 flex items-center justify-center transition-all duration-300 ${
                         isActive
                           ? "bg-gold-base border-gold-light text-lapis-deep scale-110 shadow-lg"
                           : "bg-lapis-deep border-gold-base/40 text-gold-base/70 group-hover:border-gold-base group-hover:text-gold-light"
@@ -99,7 +99,7 @@ export const MigrationMap: React.FC = () => {
                           {step.location}
                         </h4>
                         <span
-                          className={`font-amiri text-base font-bold transition-colors ${
+                          className={`notranslate font-amiri text-base font-bold transition-colors ${
                             isActive ? "text-gold-base" : "text-gold-base/40 group-hover:text-gold-base/70"
                           }`}
                           dir="rtl"

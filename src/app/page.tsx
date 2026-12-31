@@ -4,6 +4,7 @@ import Hero from "../components/Hero";
 import Narrative from "../components/Narrative";
 import MigrationMap from "../components/MigrationMap";
 import LineageTree from "../components/LineageTree";
+import LanguageSwitcher from "../components/LanguageSwitcher";
 import { primarySources } from "../data/historicalData";
 
 export default function Home() {
@@ -14,7 +15,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           {/* Logo Brand */}
           <a href="#" className="flex items-center gap-3 group">
-            <span className="w-8 h-8 rounded-full border border-gold-base flex items-center justify-center bg-lapis-base select-none">
+            <span className="notranslate w-8 h-8 rounded-full border border-gold-base flex items-center justify-center bg-lapis-base select-none">
               <span className="font-amiri text-gold-light text-sm pt-0.5 font-bold">ف</span>
             </span>
             <div className="flex flex-col">
@@ -27,33 +28,36 @@ export default function Home() {
             </div>
           </a>
 
-          {/* Navigation Links */}
-          <nav className="flex items-center gap-4 sm:gap-6">
-            <a
-              href="#history-narrative"
-              className="text-xs sm:text-sm text-stone-300 hover:text-gold-light transition-colors font-medium tracking-wide uppercase"
-            >
-              Chronicles
-            </a>
-            <a
-              href="#migration-timeline"
-              className="text-xs sm:text-sm text-stone-300 hover:text-gold-light transition-colors font-medium tracking-wide uppercase"
-            >
-              Timeline
-            </a>
-            <a
-              href="#lineage-tree"
-              className="text-xs sm:text-sm text-stone-300 hover:text-gold-light transition-colors font-medium tracking-wide uppercase"
-            >
-              Shajara
-            </a>
-            <a
-              href="#archival-sources"
-              className="hidden sm:inline text-xs sm:text-sm text-stone-300 hover:text-gold-light transition-colors font-medium tracking-wide uppercase"
-            >
-              Sources
-            </a>
-          </nav>
+          {/* Navigation Links & Language Switcher */}
+          <div className="flex items-center gap-3 sm:gap-5">
+            <nav className="flex items-center gap-3 sm:gap-6">
+              <a
+                href="#history-narrative"
+                className="text-xs sm:text-sm text-stone-300 hover:text-gold-light transition-colors font-medium tracking-wide uppercase"
+              >
+                Chronicles
+              </a>
+              <a
+                href="#migration-timeline"
+                className="text-xs sm:text-sm text-stone-300 hover:text-gold-light transition-colors font-medium tracking-wide uppercase"
+              >
+                Timeline
+              </a>
+              <a
+                href="#lineage-tree"
+                className="text-xs sm:text-sm text-stone-300 hover:text-gold-light transition-colors font-medium tracking-wide uppercase"
+              >
+                Shajara
+              </a>
+              <a
+                href="#archival-sources"
+                className="hidden md:inline text-xs sm:text-sm text-stone-300 hover:text-gold-light transition-colors font-medium tracking-wide uppercase"
+              >
+                Sources
+              </a>
+            </nav>
+            <LanguageSwitcher />
+          </div>
         </div>
       </header>
 
@@ -88,7 +92,7 @@ export default function Home() {
                 Primary Sources &amp; References
               </h2>
               <span
-                className="font-amiri text-xl text-gold-base block mt-1.5"
+                className="notranslate font-amiri text-xl text-gold-base block mt-1.5"
                 dir="rtl"
               >
                 حوالہ جات
@@ -143,7 +147,7 @@ export default function Home() {
         <div className="max-w-5xl mx-auto flex flex-col items-center">
           {/* Islamic calligraphic blessing */}
           <div
-            className="mb-6 font-amiri text-lg sm:text-xl text-gold-base font-semibold leading-relaxed tracking-wider text-center select-none"
+            className="notranslate mb-6 font-amiri text-lg sm:text-xl text-gold-base font-semibold leading-relaxed tracking-wider text-center select-none"
             dir="rtl"
           >
             سَلَامٌ عَلَىٰ آلِ يَاسِينَ{" "}

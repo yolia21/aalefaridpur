@@ -1,5 +1,12 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Amiri, Plus_Jakarta_Sans } from "next/font/google";
+import {
+  Playfair_Display,
+  Amiri,
+  Plus_Jakarta_Sans,
+  Noto_Nastaliq_Urdu,
+  Vazirmatn,
+  Noto_Sans_Devanagari
+} from "next/font/google";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -20,6 +27,27 @@ const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   variable: "--font-sans",
   weight: ["300", "400", "500", "600", "700", "800"],
+  display: "swap",
+});
+
+const notoNastaliqUrdu = Noto_Nastaliq_Urdu({
+  subsets: ["arabic"],
+  variable: "--font-urdu",
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+});
+
+const vazirmatn = Vazirmatn({
+  subsets: ["arabic", "latin"],
+  variable: "--font-farsi",
+  weight: ["300", "400", "500", "600", "700"],
+  display: "swap",
+});
+
+const notoSansDevanagari = Noto_Sans_Devanagari({
+  subsets: ["devanagari", "latin"],
+  variable: "--font-hindi",
+  weight: ["300", "400", "500", "600", "700"],
   display: "swap",
 });
 
@@ -58,7 +86,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${playfair.variable} ${amiri.variable} ${plusJakarta.variable} h-full scroll-smooth antialiased`}
+      dir="ltr"
+      suppressHydrationWarning
+      className={`${playfair.variable} ${amiri.variable} ${plusJakarta.variable} ${notoNastaliqUrdu.variable} ${vazirmatn.variable} ${notoSansDevanagari.variable} h-full scroll-smooth antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream-light text-stone-900 selection:bg-gold-base/30 selection:text-lapis-deep">
         {children}

@@ -45,7 +45,7 @@ export const Narrative: React.FC = () => {
                     <span className="inline-block px-3 py-1 text-xs font-semibold tracking-wider text-gold-dark border border-gold-base/30 rounded bg-cream-base shadow-sm font-sans uppercase">
                       {era.period}
                     </span>
-                    <span className="font-amiri text-lg sm:text-xl md:text-2xl text-gold-base font-semibold leading-none pt-1" dir="rtl">
+                    <span className="notranslate font-amiri text-lg sm:text-xl md:text-2xl text-gold-base font-semibold leading-none pt-1" dir="rtl">
                       {era.urduTitle}
                     </span>
                   </div>
@@ -76,7 +76,7 @@ export const Narrative: React.FC = () => {
                           key={i}
                           className="inline-flex items-center px-3 py-1 rounded bg-lapis-base/5 border border-lapis-base/10 text-lapis-base text-xs font-medium font-sans"
                         >
-                          <span className="w-1.5 h-1.5 rounded-full bg-gold-base mr-2" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-gold-base me-2" />
                           {figure}
                         </span>
                       ))}

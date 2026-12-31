@@ -136,3 +136,86 @@ body {
   background-color: #F5F2EB !important;
   color: #C5A059 !important;
 }
+
+/* Hide default Google Translate UI artifacts */
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-menu-frame,
+.skiptranslate,
+#goog-gt-tt,
+.goog-te-balloon-frame,
+.goog-te-gadget-icon,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+.VIpgJd-ZVi9od-l4eHX-hSRGPd {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+html,
+body {
+  top: 0 !important;
+}
+
+.goog-text-highlight {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Dedicated Script Typography by Active Language */
+html[lang="ur"] body {
+  font-family: var(--font-urdu), var(--font-amiri), serif;
+  line-height: 2.35;
+}
+
+html[lang="ur"] h1,
+html[lang="ur"] h2,
+html[lang="ur"] h3,
+html[lang="ur"] h4,
+html[lang="ur"] h5,
+html[lang="ur"] h6,
+html[lang="ur"] blockquote,
+html[lang="ur"] .font-serif,
+html[lang="ur"] .font-sans {
+  font-family: var(--font-urdu), var(--font-amiri), serif !important;
+  line-height: 2.2 !important;
+}
+
+html[lang="ur"] p,
+html[lang="ur"] li,
+html[lang="ur"] a,
+html[lang="ur"] button {
+  line-height: 2.2;
+}
+
+html[lang="ar"] body,
+html[lang="ar"] .font-serif,
+html[lang="ar"] .font-sans {
+  font-family: var(--font-amiri), serif !important;
+  line-height: 1.9;
+}
+
+html[lang="fa"] body,
+html[lang="fa"] .font-serif,
+html[lang="fa"] .font-sans {
+  font-family: var(--font-farsi), var(--font-amiri), sans-serif !important;
+  line-height: 1.85;
+}
+
+html[lang="hi"] body,
+html[lang="hi"] .font-serif,
+html[lang="hi"] .font-sans {
+  font-family: var(--font-hindi), var(--font-sans), sans-serif !important;
+  line-height: 1.75;
+}
+
+/* Preserve monospace dates/numbers and calligraphic Arabic/Urdu medallions */
+html[lang] .font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  line-height: 1.4 !important;
+}
+
+html[lang] .notranslate .font-amiri,
+html[lang] .font-amiri.notranslate {
+  font-family: var(--font-amiri), serif !important;
+}
