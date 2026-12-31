@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { BookMarked } from "lucide-react";
 import Hero from "../components/Hero";
 import Narrative from "../components/Narrative";
@@ -16,10 +17,15 @@ export default function Home() {
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           {/* Logo Brand */}
           <a href="#" className="flex items-center gap-3 group">
-            <span className="notranslate w-9 h-9 rounded-full border border-gold-base flex items-center justify-center bg-emerald-deep shadow-inner select-none">
-              <span className="font-urdu text-gold-light text-base font-bold pt-0.5">
-                ف
-              </span>
+            <span className="notranslate w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-cream-light p-0.5 ring-1 ring-gold-base/80 shadow-md flex items-center justify-center overflow-hidden shrink-0 select-none">
+              <Image
+                src="/logo.png"
+                alt="Aal-e-Faridpur Logo"
+                width={44}
+                height={44}
+                priority
+                className="w-full h-full object-contain"
+              />
             </span>
             <div className="flex flex-col">
               <span className="font-serif text-sm sm:text-base font-bold text-gold-light tracking-wide leading-none">
@@ -147,6 +153,17 @@ export default function Home() {
         />
 
         <div className="relative z-10 max-w-5xl mx-auto flex flex-col items-center">
+          {/* Footer Heritage Crest Logo */}
+          <div className="notranslate mb-6 w-20 h-20 rounded-full bg-cream-light p-1.5 ring-2 ring-gold-base/65 shadow-xl flex items-center justify-center overflow-hidden select-none">
+            <Image
+              src="/logo.png"
+              alt="Aal-e-Faridpur Logo"
+              width={80}
+              height={80}
+              className="w-full h-full object-contain"
+            />
+          </div>
+
           {/* Islamic calligraphic blessing */}
           <div
             className="notranslate mb-5 text-lg sm:text-xl text-gold-base font-semibold tracking-wider text-center select-none flex flex-wrap items-center justify-center gap-3"

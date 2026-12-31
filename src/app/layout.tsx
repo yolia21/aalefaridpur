@@ -49,6 +49,7 @@ export const viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://aalefaridpur.vercel.app"),
   title: "The Faridpur Syeds | Historical Archive & Lineage",
   description: "A premium archive documenting the noble lineage, spiritual legacy, and geographical migrations of the Syed family of Faridpur. Tracing their ancestry to the Ahl al-Bayt (آلِ بیت).",
   keywords: [
@@ -62,12 +63,31 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "The Faridpur Syeds Heritage Society" }],
   robots: "index, follow",
+  icons: {
+    icon: "/logo.png",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
+  },
   openGraph: {
     title: "The Faridpur Syeds | Historical Archive & Lineage",
     description: "Explore the geographical journey, historical milestones, and unbroken lineage of the Faridpur Syeds.",
     type: "website",
     locale: "en_US",
-  }
+    images: [
+      {
+        url: "/logo.png",
+        width: 1024,
+        height: 1024,
+        alt: "Aal-e-Faridpur — The Faridpur Syeds Heritage Crest",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "The Faridpur Syeds | Historical Archive & Lineage",
+    description: "Explore the geographical journey, historical milestones, and unbroken lineage of the Faridpur Syeds.",
+    images: ["/logo.png"],
+  },
 };
 
 export default function RootLayout({

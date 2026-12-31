@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import IslamicDivider from "./IslamicDivider";
 
 const CornerFiligree: React.FC<{ className?: string }> = ({ className = "" }) => (
@@ -102,44 +103,22 @@ export const Hero: React.FC = () => {
       <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-transparent via-gold-base to-transparent" />
 
       <div className="relative z-10 max-w-5xl mx-auto text-center flex flex-col items-center">
-        {/* Top Calligraphic Emblem inside 8-Pointed Rub el Hizb (۞) Gold-and-Emerald Seal */}
-        <div className="notranslate relative mb-7 flex items-center justify-center w-24 h-24 sm:w-28 sm:h-28 select-none">
-          <svg
+        {/* Aal-e-Faridpur Heritage Crest Logo */}
+        <div className="notranslate relative mb-7 flex items-center justify-center select-none">
+          <div
             aria-hidden="true"
-            viewBox="0 0 120 120"
-            className="absolute inset-0 w-full h-full drop-shadow-xl"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <circle cx="60" cy="60" r="56" stroke="#C5A059" strokeWidth="0.9" strokeOpacity="0.45" strokeDasharray="2 4" />
-            <rect
-              x="22"
-              y="22"
-              width="76"
-              height="76"
-              fill="#0F3D2E"
-              stroke="#C5A059"
-              strokeWidth="1.8"
+            className="absolute -inset-2.5 rounded-full bg-gradient-to-tr from-emerald-base/40 via-gold-base/35 to-gold-light/30 blur-md opacity-75 pointer-events-none"
+          />
+          <div className="relative w-32 h-32 sm:w-36 sm:h-36 rounded-full bg-cream-light p-2 ring-2 ring-gold-base/80 border-2 border-emerald-deep/25 shadow-2xl flex items-center justify-center overflow-hidden">
+            <Image
+              src="/logo.png"
+              alt="Aal-e-Faridpur — The Faridpur Syeds Heritage Crest"
+              width={160}
+              height={160}
+              priority
+              className="w-full h-full object-contain"
             />
-            <rect
-              x="22"
-              y="22"
-              width="76"
-              height="76"
-              transform="rotate(45 60 60)"
-              fill="#14533C"
-              fillOpacity="0.92"
-              stroke="#E2C374"
-              strokeWidth="1.8"
-            />
-            <circle cx="60" cy="60" r="31" fill="#0F3D2E" stroke="#E2C374" strokeWidth="1.1" />
-          </svg>
-          <span
-            className="relative z-10 font-urdu text-2xl sm:text-3xl text-gold-light font-bold pt-1"
-            dir="rtl"
-          >
-            سید
-          </span>
+          </div>
         </div>
 
         {/* Sayyid Heritage Eyebrow Badge */}
