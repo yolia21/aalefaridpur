@@ -31,7 +31,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 const notoNastaliqUrdu = Noto_Nastaliq_Urdu({
   subsets: ["arabic"],
-  variable: "--font-urdu",
+  variable: "--font-noto-nastaliq-urdu",
   weight: ["400", "500", "600", "700"],
   display: "swap",
 });

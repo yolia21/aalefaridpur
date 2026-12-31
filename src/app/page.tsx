@@ -5,18 +5,21 @@ import Narrative from "../components/Narrative";
 import MigrationMap from "../components/MigrationMap";
 import LineageTree from "../components/LineageTree";
 import LanguageSwitcher from "../components/LanguageSwitcher";
+import IslamicDivider from "../components/IslamicDivider";
 import { primarySources } from "../data/historicalData";
 
 export default function Home() {
   return (
     <div className="flex-1 flex flex-col font-sans bg-cream-light min-h-full">
       {/* Premium Header / Navigation */}
-      <header className="sticky top-0 z-50 bg-lapis-deep/95 border-b border-gold-base/20 backdrop-blur-md px-4 sm:px-6 lg:px-8 py-4 shadow-md transition-all duration-300">
+      <header className="sticky top-0 z-50 bg-lapis-deep/95 border-b border-gold-base/30 backdrop-blur-md px-4 sm:px-6 lg:px-8 py-4 shadow-md transition-all duration-300">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           {/* Logo Brand */}
           <a href="#" className="flex items-center gap-3 group">
-            <span className="notranslate w-8 h-8 rounded-full border border-gold-base flex items-center justify-center bg-lapis-base select-none">
-              <span className="font-amiri text-gold-light text-sm pt-0.5 font-bold">ف</span>
+            <span className="notranslate w-9 h-9 rounded-full border border-gold-base flex items-center justify-center bg-emerald-deep shadow-inner select-none">
+              <span className="font-urdu text-gold-light text-base font-bold pt-0.5">
+                ف
+              </span>
             </span>
             <div className="flex flex-col">
               <span className="font-serif text-sm sm:text-base font-bold text-gold-light tracking-wide leading-none">
@@ -78,13 +81,19 @@ export default function Home() {
         {/* Primary Sources & References Section */}
         <section
           id="archival-sources"
-          className="bg-lapis-base text-cream-light py-16 px-4 sm:px-6 lg:px-8 border-t-2 border-gold-base/30"
+          className="relative bg-gradient-to-b from-lapis-base via-[#0C2630] to-lapis-base text-cream-light py-16 px-4 sm:px-6 lg:px-8 border-t-2 border-gold-base/35 overflow-hidden"
         >
-          <div className="max-w-5xl mx-auto">
+          {/* Subtle Girih Pattern */}
+          <div
+            aria-hidden="true"
+            className="notranslate absolute inset-0 girih-pattern opacity-[0.04] pointer-events-none"
+          />
+
+          <div className="relative z-10 max-w-5xl mx-auto">
             <div className="text-center mb-10">
-              <div className="inline-flex items-center justify-center gap-2 text-gold-base mb-2">
-                <BookMarked className="w-4 h-4" />
-                <span className="text-xs font-sans font-semibold tracking-widest uppercase">
+              <div className="inline-flex items-center justify-center gap-2 px-3.5 py-1 rounded-full bg-emerald-deep/75 border border-gold-base/40 text-gold-light mb-3">
+                <BookMarked className="w-3.5 h-3.5 text-gold-base" />
+                <span className="text-[11px] font-sans font-semibold tracking-widest uppercase">
                   Archival Bibliography
                 </span>
               </div>
@@ -92,26 +101,22 @@ export default function Home() {
                 Primary Sources &amp; References
               </h2>
               <span
-                className="notranslate font-amiri text-xl text-gold-base block mt-1.5"
+                className="notranslate font-urdu text-xl text-gold-base block mt-1.5"
                 dir="rtl"
               >
                 حوالہ جات
               </span>
-              <div className="mt-3 flex items-center justify-center">
-                <div className="h-[1px] bg-gold-base/30 w-14" />
-                <span className="mx-3 text-gold-base text-xs">✦</span>
-                <div className="h-[1px] bg-gold-base/30 w-14" />
-              </div>
+              <IslamicDivider variant="dark" className="my-3" />
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
               {primarySources.map((source, index) => (
                 <div
                   key={source.id}
-                  className="relative rounded-lg border border-gold-base/25 bg-lapis-deep/70 p-5 shadow-md hover:border-gold-base/55 transition-colors"
+                  className="relative rounded-lg border border-gold-base/30 bg-lapis-deep/75 p-5 shadow-md hover:border-gold-base/65 transition-colors"
                 >
                   <div className="flex items-start gap-3">
-                    <span className="shrink-0 w-6 h-6 rounded-full border border-gold-base/50 bg-lapis-base text-gold-light font-mono text-[11px] font-bold flex items-center justify-center mt-0.5">
+                    <span className="shrink-0 w-6 h-6 rounded-full border border-gold-base/60 bg-emerald-deep text-gold-light font-mono text-[11px] font-bold flex items-center justify-center mt-0.5">
                       {index + 1}
                     </span>
                     <div>
@@ -134,32 +139,29 @@ export default function Home() {
       </main>
 
       {/* Premium Heritage Footer */}
-      <footer className="bg-lapis-deep text-cream-light py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-t border-gold-base/25 relative overflow-hidden">
-        {/* Background lattice */}
+      <footer className="bg-lapis-deep text-cream-light py-12 lg:py-16 px-4 sm:px-6 lg:px-8 border-t border-gold-base/30 relative overflow-hidden">
+        {/* Background girih lattice */}
         <div
-          className="absolute inset-0 opacity-[0.015] pointer-events-none"
-          style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0 L40 10 L30 20 L20 10 Z' fill='%23C5A059'/%3E%3C/svg%3E")`,
-            backgroundSize: "30px 30px"
-          }}
+          aria-hidden="true"
+          className="notranslate absolute inset-0 girih-pattern opacity-[0.03] pointer-events-none"
         />
 
-        <div className="max-w-5xl mx-auto flex flex-col items-center">
+        <div className="relative z-10 max-w-5xl mx-auto flex flex-col items-center">
           {/* Islamic calligraphic blessing */}
           <div
-            className="notranslate mb-6 font-amiri text-lg sm:text-xl text-gold-base font-semibold leading-relaxed tracking-wider text-center select-none"
+            className="notranslate mb-5 text-lg sm:text-xl text-gold-base font-semibold tracking-wider text-center select-none flex flex-wrap items-center justify-center gap-3"
             dir="rtl"
           >
-            سَلَامٌ عَلَىٰ آلِ يَاسِينَ{" "}
-            <span className="text-gold-light/60">|</span> آلِ بیتِ رسول ﷺ
+            <span className="font-amiri text-xl sm:text-2xl">
+              سَلَامٌ عَلَىٰ آلِ يَاسِينَ
+            </span>
+            <span className="text-gold-light/60">۞</span>
+            <span className="font-urdu text-lg sm:text-xl text-gold-light">
+              آلِ بیتِ رسول ﷺ
+            </span>
           </div>
 
-          {/* Medallion line */}
-          <div className="flex items-center justify-center w-full max-w-sm mb-6">
-            <div className="h-[1px] bg-gold-base/20 flex-1" />
-            <span className="mx-3 text-gold-base/50 text-xs">✦</span>
-            <div className="h-[1px] bg-gold-base/20 flex-1" />
-          </div>
+          <IslamicDivider variant="dark" className="mb-6" />
 
           <p className="text-center font-serif text-xs sm:text-sm text-stone-300 max-w-2xl leading-relaxed italic mb-8">
             &ldquo;Dedicated to the preservation of the sacred memory of our

@@ -6,21 +6,26 @@
   --color-lapis-medium: #163A5F;
   --color-lapis-light: #235282;
 
+  --color-emerald-deep: #0F3D2E;
+  --color-emerald-base: #14533C;
+  --color-emerald-light: #1E6F52;
+
   --color-gold-light: #E2C374;
   --color-gold-base: #C5A059;
   --color-gold-dark: #9C7A3C;
 
-  --color-cream-light: #FDFBF7;
-  --color-cream-base: #F5F2EB;
-  --color-cream-dark: #E8E2D5;
+  --color-cream-light: #FAF6EE;
+  --color-cream-base: #F5F0E4;
+  --color-cream-dark: #E6DEC8;
 
   --font-serif: var(--font-playfair), Georgia, serif;
   --font-amiri: var(--font-amiri), serif;
+  --font-urdu: var(--font-noto-nastaliq-urdu), "Noto Nastaliq Urdu", serif;
   --font-sans: var(--font-sans), system-ui, sans-serif;
 }
 
 :root {
-  --background: #FDFBF7;
+  --background: #FAF6EE;
   --foreground: #1C1917;
 }
 
@@ -49,21 +54,47 @@ body {
   background: #9C7A3C;
 }
 
-/* High-fidelity CSS parchment paper texture overlay */
+/* High-fidelity CSS parchment paper texture & Islamic geometric girih overlay */
 .parchment-texture {
-  background-color: #FDFBF7;
+  background-color: #FAF6EE;
   background-image: 
     radial-gradient(rgba(197, 160, 89, 0.08) 1px, transparent 0),
-    radial-gradient(rgba(197, 160, 89, 0.05) 1px, transparent 0);
+    radial-gradient(rgba(15, 61, 46, 0.04) 1px, transparent 0);
   background-size: 24px 24px;
   background-position: 0 0, 12px 12px;
 }
 
-/* Traditional Arabic calligraphic script adjustment */
-.urdu-script, .arabic-script {
-  font-family: var(--font-amiri);
+.girih-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C5A059' stroke-width='0.75'%3E%3Cpolygon points='48,4 60,36 92,48 60,60 48,92 36,60 4,48 36,36'/%3E%3Cpolygon points='48,18 68,28 78,48 68,68 48,78 28,68 18,48 28,28'/%3E%3Ccircle cx='48' cy='48' r='10'/%3E%3Cpath d='M0,0 L18,18 M96,0 L78,18 M0,96 L18,78 M96,96 L78,78'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 96px 96px;
+}
+
+/* Dedicated Nastaliq Urdu utility class — always renders in Noto Nastaliq Urdu */
+.font-urdu {
+  font-family: var(--font-noto-nastaliq-urdu), "Noto Nastaliq Urdu", serif !important;
+  line-height: 2.25 !important;
   direction: rtl;
   unicode-bidi: embed;
+}
+
+/* Traditional Arabic calligraphic script adjustment */
+.urdu-script {
+  font-family: var(--font-noto-nastaliq-urdu), "Noto Nastaliq Urdu", serif !important;
+  line-height: 2.25 !important;
+  direction: rtl;
+  unicode-bidi: embed;
+}
+
+.arabic-script {
+  font-family: var(--font-amiri), serif;
+  direction: rtl;
+  unicode-bidi: embed;
+}
+
+/* Mughal pointed arch silhouette for manuscript artwork frames */
+.mughal-arch-top {
+  border-top-left-radius: 50% 22%;
+  border-top-right-radius: 50% 22%;
 }
 
 /* Premium micro-animations */
@@ -164,7 +195,7 @@ body {
 
 /* Dedicated Script Typography by Active Language */
 html[lang="ur"] body {
-  font-family: var(--font-urdu), var(--font-amiri), serif;
+  font-family: var(--font-noto-nastaliq-urdu), "Noto Nastaliq Urdu", serif;
   line-height: 2.35;
 }
 
@@ -177,15 +208,15 @@ html[lang="ur"] h6,
 html[lang="ur"] blockquote,
 html[lang="ur"] .font-serif,
 html[lang="ur"] .font-sans {
-  font-family: var(--font-urdu), var(--font-amiri), serif !important;
-  line-height: 2.2 !important;
+  font-family: var(--font-noto-nastaliq-urdu), "Noto Nastaliq Urdu", serif !important;
+  line-height: 2.25 !important;
 }
 
 html[lang="ur"] p,
 html[lang="ur"] li,
 html[lang="ur"] a,
 html[lang="ur"] button {
-  line-height: 2.2;
+  line-height: 2.25;
 }
 
 html[lang="ar"] body,
