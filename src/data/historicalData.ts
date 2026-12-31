@@ -276,7 +276,7 @@ export const shajaraTrunk: ShajaraTrunkNode[] = [
     id: "gen-5-abdullah",
     generation: 5,
     name: "Syedna Abdullah Kutub-ul-Karim",
-    urduName: "سیدنا عبداللہ قطب الکریم",
+    urduName: "سیدنا عبداللہ کُتُبُ الْکَرِیم",
     title: "Early Patriarch",
     details:
       "Son of Imam Muhammad al-Baqir and direct link carrying the noble Baqiri-Husseini lineage forward from the Hijaz.",
