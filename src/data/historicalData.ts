@@ -915,10 +915,11 @@ export const shajaraTrunk: ShajaraTrunkNode[] = [
         name: "Haji Syed Abdul Majeed",
         urduName: "حاجی سید عبدالمجید",
         dates: "d. 1939",
+        spouse: "Syedah Itrat Khatoon",
         subGroupLabel: "Mahal-e-Sani (Second Wife — محلِ ثانی)",
         title: "Majeed Building (Patna City) & Majeed Court (Calcutta)",
         details:
-          "Son of Haji Syed Muhammad Shubrati from Mahal-e-Sani (d. 1939). Prominent merchant and builder of Majeed Building in Patna City and Majeed Court in Calcutta.",
+          "Son of Haji Syed Muhammad Shubrati from Mahal-e-Sani. Married Syedah Itrat Khatoon. Prominent merchant and builder of Majeed Building in Patna City and Majeed Court in Calcutta. Passed away in 1939 in Calcutta, West Bengal, India.",
         children: [
           {
             id: "branch-abdul-hameed",
@@ -938,8 +939,59 @@ export const shajaraTrunk: ShajaraTrunkNode[] = [
             name: "Syed Muhammad Kazim",
             urduName: "سید محمد کاظم",
             dates: "1910–1958",
+            spouse: "Israr Jannat",
             details:
-              "Son of Haji Syed Abdul Majeed. Born in 1910 and passed away on October 16, 1958 in Karachi (1910–1958)."
+              "Son of Haji Syed Abdul Majeed and Syedah Itrat Khatoon. Born in 1910 in Calcutta, West Bengal, India, and married Israr Jannat. Passed away on October 16, 1958 in Karachi, Sindh, Pakistan (age 48).",
+            children: [
+              {
+                id: "branch-kazim-tara",
+                name: "Tara Kazim",
+                urduName: "تارہ کاظم",
+                dates: "1926–1937",
+                details:
+                  "Daughter of Syed Muhammad Kazim and Israr Jannat (1926–1937, Calcutta)."
+              },
+              {
+                id: "branch-kazim-shamim-ara",
+                name: "Shamim Ara",
+                urduName: "شمیم آراء",
+                dates: "1928–2006",
+                details:
+                  "Daughter of Syed Muhammad Kazim and Israr Jannat. Born December 19, 1928 in Calcutta; passed away in 2006."
+              },
+              {
+                id: "branch-kazim-mumtaz-jannat",
+                name: "Mumtaz Jannat",
+                urduName: "ممتاز جنت",
+                dates: "1930–2024",
+                details:
+                  "Daughter of Syed Muhammad Kazim and Israr Jannat. Born June 1, 1930; passed away in 2024."
+              },
+              {
+                id: "branch-kazim-maqsood-azam",
+                name: "Syed Maqsood Azam",
+                urduName: "سید مقصود اعظم",
+                dates: "1934–2024",
+                details:
+                  "Son of Syed Muhammad Kazim and Israr Jannat. Born October 12, 1934 in Calcutta; passed away in 2024."
+              },
+              {
+                id: "branch-kazim-masoud-azam",
+                name: "Syed Masoud Azam",
+                urduName: "سید مسعود اعظم",
+                dates: "1944–2024",
+                details:
+                  "Son of Syed Muhammad Kazim and Israr Jannat. Born May 28, 1944 in Karachi; passed away in 2024."
+              },
+              {
+                id: "branch-kazim-rana",
+                name: "Rana Kazim",
+                urduName: "رعنا کاظم",
+                dates: "1947–2024",
+                details:
+                  "Daughter of Syed Muhammad Kazim and Israr Jannat. Born September 2, 1947 in Karachi; passed away in 2024."
+              }
+            ]
           },
           {
             id: "branch-sharfuddin-ahmad",
