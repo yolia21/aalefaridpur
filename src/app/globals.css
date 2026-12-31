@@ -103,9 +103,8 @@ body {
   font-family: inherit;
 }
 
-.historical-map .leaflet-layer {
-  /* Keep oceans blue and enhance map readability by using a light contrast/saturation adjustment */
-  filter: saturate(1.1) brightness(0.98) contrast(1.02);
+.historical-map .leaflet-tile-pane {
+  filter: sepia(0.35) contrast(0.95) brightness(0.98);
 }
 
 .historical-map .leaflet-popup-content-wrapper {

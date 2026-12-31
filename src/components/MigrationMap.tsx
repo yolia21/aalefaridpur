@@ -126,8 +126,8 @@ export const MigrationMap: React.FC = () => {
             </div>
           </div>
 
-          {/* Plotted Vector Map Block (5 columns on desktop) */}
-          <div className="lg:col-span-5 flex flex-col justify-start">
+          {/* Sticky Vintage Map Plotter Block (5 columns on desktop) */}
+          <div className="lg:col-span-5 lg:sticky lg:top-24 lg:self-start flex flex-col justify-start">
             <h3 className="font-serif text-lg tracking-widest text-gold-light uppercase mb-6 border-b border-gold-base/20 pb-3 flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-gold-base" />
               Vintage Map Plotter
