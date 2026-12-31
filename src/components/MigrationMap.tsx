@@ -176,21 +176,6 @@ export const MigrationMap: React.FC = () => {
                   onSelectWaypoint={(step) => setActiveStep(step)}
                 />
               </div>
-
-              {/* Map Footer Metadata Block */}
-              <div className="relative z-10 border-t border-gold-base/25 pt-3 mt-4 text-center">
-                <span className="font-serif text-[11px] font-bold text-emerald-deep uppercase block mb-1">
-                  Geographic Key &amp; Map Coordinates
-                </span>
-                <p className="text-[10px] text-stone-600 font-sans leading-relaxed px-4">
-                  Showing step {activeStep} node:{" "}
-                  <span className="font-semibold text-lapis-base">
-                    {migrationSteps[activeStep - 1]?.location}
-                  </span>
-                  , tracking the route and spiritual legacy on an interactive
-                  geographical tile layer.
-                </p>
-              </div>
             </div>
           </div>
         </div>
