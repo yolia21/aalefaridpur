@@ -815,7 +815,7 @@ export const shajaraTrunk: ShajaraTrunkNode[] = [
         id: "branch-abdul-latif",
         name: "Haji Syed Abdul Latif",
         urduName: "حاجی سید عبداللطیف",
-        dates: "1865 – 1944",
+        dates: "1865–1944",
         spouse: "Bibi Wilayati Begum (d. 1937)",
         subGroupLabel: "Mahal-e-Sani (Second Wife — محلِ ثانی)",
         details:
@@ -937,7 +937,9 @@ export const shajaraTrunk: ShajaraTrunkNode[] = [
             id: "branch-majeed-kazim",
             name: "Syed Muhammad Kazim",
             urduName: "سید محمد کاظم",
-            details: "Son of Haji Syed Abdul Majeed."
+            dates: "1910–1958",
+            details:
+              "Son of Haji Syed Abdul Majeed. Born in 1910 and passed away on October 16, 1958 in Karachi (1910–1958)."
           },
           {
             id: "branch-sharfuddin-ahmad",
