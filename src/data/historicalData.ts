@@ -986,7 +986,7 @@ export const shajaraTrunk: ShajaraTrunkNode[] = [
               {
                 id: "branch-kazim-rana",
                 name: "Rana Kazim",
-                urduName: "رعنا کاظم",
+                urduName: "رانا کاظم",
                 dates: "1947–2024",
                 details:
                   "Daughter of Syed Muhammad Kazim and Israr Jannat. Born September 2, 1947 in Karachi; passed away in 2024."
